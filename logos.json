@@ -117,15 +117,16 @@
       "aliases": [
         "Волейбол|Лига чемпионов CEV"
       ],
-      "note": "Проверить актуальность версии и право использования перед публикацией."
+      "note": "Архивная эмблема 2021; проверить актуальность и разрешение."
     },
     "vhl": {
       "file": "vhl.png",
       "aliases": [
         "Хоккей|ВХЛ"
       ],
-      "note": "Нужен проверенный оригинал, пока отображается спортивная иллюстрация.",
-      "source": "https://www.vhlru.ru/"
+      "note": "Историческая эмблема из справочника; сверить с действующей.",
+      "source": "https://en.wikipedia.org/wiki/File:Supreme_Hockey_League.svg",
+      "url": "https://upload.wikimedia.org/wikipedia/en/3/39/Supreme_Hockey_League.svg"
     },
     "mhl": {
       "file": "mhl.png",
@@ -153,15 +154,15 @@
       "source": "https://vtb-league.com/ru/pages/about-logos/"
     },
     "bcl": {
-      "file": "bcl.svg",
+      "file": "bcl-official.png",
       "aliases": [
         "Баскетбол|Лига чемпионов (баскетбол)",
         "Баскетбол|Лига чемпионов FIBA",
         "Баскетбол|Лига чемпионов"
       ],
-      "note": "Архивная версия эмблемы; проверить соответствие текущему сезону и условия использования.",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Basketball_Champions_League_regular_season.svg",
-      "source": "https://commons.wikimedia.org/wiki/File:Basketball_Champions_League_regular_season.svg"
+      "note": "Старый файл bcl.svg является картой, не эмблемой. Только вручную проверенный официальный bcl-official.png.",
+      "source": "https://www.championsleague.basketball/",
+      "skip_legacy_local": true
     },
     "elite2": {
       "file": "elite2.png",
@@ -175,7 +176,9 @@
       "aliases": [
         "Волейбол|Италия. Суперлига"
       ],
-      "note": "Нужен проверенный оригинал, пока отображается спортивная иллюстрация."
+      "note": "Эмблема SuperLega; проверить актуальность и право использования.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Superlega_Italian_Volleyball_League.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Superlega_Italian_Volleyball_League.png"
     },
     "challenger": {
       "file": "challenger.png",
@@ -215,6 +218,17 @@
         "Футбол|Россия. Премьер-лига"
       ],
       "note": "Проверить версию и право использования."
+    },
+    "ufc": {
+      "file": "ufc.svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/UFC_Logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:UFC_Logo.svg",
+      "aliases": [
+        "Единоборства|UFC",
+        "ММА|UFC",
+        "MMA|UFC"
+      ],
+      "note": "Использовать только для UFC, не для других промоушенов. Проверить права."
     }
   },
   "photos": {
@@ -233,25 +247,28 @@
       "license": "https://unsplash.com/license"
     },
     "basketball": {
-      "file": "basketball.jpg",
-      "url": "https://images.unsplash.com/photo-1768842407056-6c64fe629c2e?fit=crop&w=1200&h=700&q=78&fm=jpg",
-      "author": "Jelle Coelingh",
-      "source": "https://unsplash.com/photos/empty-basketball-court-with-hoop-and-doors-3ywRO6wbF_k",
-      "license": "https://unsplash.com/license"
+      "file": "basketball-062.jpg",
+      "url": "https://images.unsplash.com/photo-1694437590805-cf944ceb41c4?fit=max&w=1400&q=83&fm=jpg",
+      "author": "Robin Jonathan Deutsch",
+      "source": "https://unsplash.com/photos/a-close-up-of-a-basketball-on-a-court-vgoWGWn0h50",
+      "license": "https://unsplash.com/license",
+      "skip_legacy_local": true
     },
     "tennis": {
-      "file": "tennis.jpg",
-      "url": "https://images.unsplash.com/photo-1719581818342-4b5332a2c5ef?fit=crop&w=1200&h=700&q=78&fm=jpg",
-      "author": "Alex Gruber",
-      "source": "https://unsplash.com/photos/a-tennis-ball-sitting-on-a-tennis-court-L-Fz3GWKfsw",
-      "license": "https://unsplash.com/license"
+      "file": "tennis-062.jpg",
+      "url": "https://images.unsplash.com/photo-1684443726772-41e78c5d1e23?fit=max&w=1400&q=83&fm=jpg",
+      "author": "Kateryna Hliznitsova",
+      "source": "https://unsplash.com/photos/a-tennis-racket-and-two-tennis-balls-on-a-tennis-court-DNgXjCaKf74",
+      "license": "https://unsplash.com/license",
+      "skip_legacy_local": true
     },
     "volleyball": {
-      "file": "volleyball.jpg",
-      "url": "https://images.unsplash.com/photo-1647686897464-556f132efe4a?fit=crop&w=1200&h=700&q=78&fm=jpg",
-      "author": "Derek Lee",
-      "source": "https://unsplash.com/photos/a-volleyball-court-with-a-net-and-a-bench-V2j5yh2tuwQ",
-      "license": "https://unsplash.com/license"
+      "file": "volleyball-062.jpg",
+      "url": "https://images.unsplash.com/photo-1743203528018-68659ff72a76?fit=max&w=1400&q=83&fm=jpg",
+      "author": "Naveen Ketterer",
+      "source": "https://unsplash.com/photos/volleyball-players-jump-to-hit-the-ball-over-the-net-ErPSzVX066Q",
+      "license": "https://unsplash.com/license",
+      "skip_legacy_local": true
     },
     "esports": {
       "file": "esports.jpg",
@@ -259,6 +276,14 @@
       "author": "Axville",
       "source": "https://unsplash.com/photos/person-holding-gaming-keyboard-V0GZbofguzo",
       "license": "https://unsplash.com/license"
+    },
+    "combat": {
+      "file": "combat-062.jpg",
+      "url": "https://images.unsplash.com/photo-1716307043003-dbe6a5cc496e?fit=max&w=1400&q=83&fm=jpg",
+      "author": "Temple Noble Art",
+      "source": "https://unsplash.com/photos/a-boxing-ring-with-a-pair-of-boxing-gloves-hanging-from-the-ceiling-TeL4E6S5BQU",
+      "license": "https://unsplash.com/license",
+      "skip_legacy_local": true
     }
   }
 }
