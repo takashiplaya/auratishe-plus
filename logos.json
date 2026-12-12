@@ -112,29 +112,33 @@
     },
     "cev": {
       "file": "cev.png",
-      "source": "https://commons.wikimedia.org/wiki/File:CEV_Champions_League_2021_Logo.png",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/CEV_Champions_League_2021_Logo.png",
+      "source": "https://www.zerozero.pt/competicao/liga-dos-campeoes-voleibol",
+      "url": "https://www.zerozero.pt/img/logos/competicoes/3850_imgbank_lc_20250716190108.png",
       "aliases": [
         "Волейбол|Лига чемпионов CEV"
       ],
-      "note": "Архивная эмблема 2021; проверить актуальность и разрешение."
+      "note": "Эмблема CEV Champions League Volley без сезона из справочника 2025/26; проверить актуальность и разрешение.",
+      "skip_legacy_local": true
     },
     "vhl": {
       "file": "vhl.png",
       "aliases": [
         "Хоккей|ВХЛ"
       ],
-      "note": "Историческая эмблема из справочника; сверить с действующей.",
-      "source": "https://en.wikipedia.org/wiki/File:Supreme_Hockey_League.svg",
-      "url": "https://upload.wikimedia.org/wikipedia/en/3/39/Supreme_Hockey_League.svg"
+      "note": "Базовая эмблема ВХЛ без сезонного спонсора; сторонний справочник. Не подтверждена версия 2026/27.",
+      "source": "https://www.thesportsdb.com/season/4919-russian-vhl/2025-2026",
+      "url": "https://r2.thesportsdb.com/images/media/league/badge/tyad1s1630125596.png",
+      "skip_legacy_local": true
     },
     "mhl": {
       "file": "mhl.png",
       "aliases": [
         "Хоккей|МХЛ"
       ],
-      "note": "Нужен проверенный оригинал, пока отображается спортивная иллюстрация.",
-      "source": "https://mhl.khl.ru/about/smi/"
+      "note": "Эмблема МХЛ без сезонного спонсора, найденная на сайте продавца лицензированной атрибутики. Актуальность и разрешение проверить.",
+      "source": "https://mhl.khl.ru/about/smi/",
+      "url": "https://shop.atributika.ru/upload/medialibrary/15c/5z0uzqi2ub7jr4vlw7njfqy54gypjp32.png",
+      "skip_legacy_local": true
     },
     "khl": {
       "file": "khl.png",
@@ -160,16 +164,23 @@
         "Баскетбол|Лига чемпионов FIBA",
         "Баскетбол|Лига чемпионов"
       ],
-      "note": "Старый файл bcl.svg является картой, не эмблемой. Только вручную проверенный официальный bcl-official.png.",
-      "source": "https://www.championsleague.basketball/",
-      "skip_legacy_local": true
+      "note": "Эмблема Basketball Champions League из календаря клуба Unicaja 2026/27; старый bcl.svg с картой запрещён.",
+      "source": "https://www.unicajabaloncesto.com/calendario",
+      "skip_legacy_local": true,
+      "url": "https://www.unicajabaloncesto.com/Documentos/Logos_competiciones/logo-9.jpg"
     },
     "elite2": {
       "file": "elite2.png",
       "aliases": [
         "Баскетбол|Франция. Élite 2"
       ],
-      "note": "Нужен проверенный оригинал, пока отображается спортивная иллюстрация."
+      "note": "Эмблема Élite 2 от LNB, 2025. URL Wikimedia вычислен по имени файла; загрузка не проверена. Запасной источник BasketEurope.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/%C3%89lite_2_Logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%89lite_2_Logo.svg",
+      "alternates": [
+        "https://storage.ghost.io/c/4e/35/4e358a91-7b6f-466f-b853-f2c93f36c4dc/content/images/2025/07/LNB_Logo_ELITE2_RVB_ROUGE.png"
+      ],
+      "skip_legacy_local": true
     },
     "italy-volley": {
       "file": "italy-volley.png",
@@ -185,7 +196,7 @@
       "aliases": [
         "Теннис|ATP Challenger. Нонтхабури 3"
       ],
-      "note": "Нужен проверенный оригинал, пока отображается спортивная иллюстрация.",
+      "note": "Нужен оригинал ATP Challenger Tour, не ATP Tour. Ручная загрузка; версию проверить.",
       "source": "https://www.atptour.com/en/news/atp-challenger-tour-on-the-rise-campaign"
     },
     "epl": {
