@@ -1,151 +1,264 @@
 {
-  "nhl": {
-    "file": "nhl.svg",
-    "source": "https://commons.wikimedia.org/wiki/File:National_Hockey_League_shield.svg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/National_Hockey_League_shield.svg",
-    "aliases": [
-      "Хоккей|НХЛ",
-      "Хоккей|NHL"
-    ],
-    "note": "Проверить актуальность версии и право использования перед публикацией."
+  "logos": {
+    "nhl": {
+      "file": "nhl.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:National_Hockey_League_shield.svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/National_Hockey_League_shield.svg",
+      "aliases": [
+        "Хоккей|НХЛ",
+        "Хоккей|NHL"
+      ],
+      "note": "Проверить актуальность версии и право использования перед публикацией."
+    },
+    "nba": {
+      "file": "nba.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:National_Basketball_Association_logo_2017-present.svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/National_Basketball_Association_logo_2017-present.svg",
+      "aliases": [
+        "Баскетбол|НБА",
+        "Баскетбол|NBA"
+      ],
+      "note": "Проверить актуальность версии и право использования перед публикацией."
+    },
+    "ucl": {
+      "file": "ucl.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:UEFA_Champions_League_logo_no_text.svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/UEFA_Champions_League_logo_no_text.svg",
+      "aliases": [
+        "Футбол|Лига чемпионов",
+        "Футбол|Лига чемпионов UEFA",
+        "Футбол|Лига чемпионов УЕФА"
+      ],
+      "note": "Проверить актуальность версии и право использования перед публикацией.",
+      "espn": "uefa.champions"
+    },
+    "uel": {
+      "file": "uel.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:UEFA_Europa_League_logo_%282024_version%29.svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/UEFA_Europa_League_logo_%282024_version%29.svg",
+      "aliases": [
+        "Футбол|Лига Европы",
+        "Футбол|Лига Европы UEFA",
+        "Футбол|Лига Европы УЕФА"
+      ],
+      "note": "Проверить актуальность версии и право использования перед публикацией.",
+      "espn": "uefa.europa",
+      "alternates": [
+        "https://upload.wikimedia.org/wikipedia/commons/1/1b/UEFA_Europa_League_logo_%282024_version%29.svg"
+      ]
+    },
+    "uecl": {
+      "file": "uecl.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:UEFA_Conference_League_full_logo_%282024_version%29.svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/UEFA_Conference_League_full_logo_%282024_version%29.svg",
+      "aliases": [
+        "Футбол|Лига конференций"
+      ],
+      "note": "Проверить актуальность версии и право использования перед публикацией.",
+      "espn": "uefa.europa.conf"
+    },
+    "laliga": {
+      "file": "laliga.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:LaLiga_logo_2023.svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/LaLiga_logo_2023.svg",
+      "aliases": [
+        "Футбол|Ла Лига",
+        "Футбол|Испания. Ла Лига",
+        "Футбол|ЛаЛига",
+        "Футбол|La Liga"
+      ],
+      "note": "Проверить актуальность версии и право использования перед публикацией.",
+      "espn": "esp.1",
+      "alternates": [
+        "https://upload.wikimedia.org/wikipedia/commons/5/54/LaLiga_EA_Sports_2023_Vertical_Logo.svg"
+      ]
+    },
+    "serie-a": {
+      "file": "serie-a.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Serie_A.svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Serie_A.svg",
+      "aliases": [
+        "Футбол|Серия А",
+        "Футбол|Италия. Серия А",
+        "Футбол|Serie A"
+      ],
+      "note": "Проверить актуальность версии и право использования перед публикацией.",
+      "espn": "ita.1",
+      "alternates": [
+        "https://upload.wikimedia.org/wikipedia/commons/e/e9/Serie_A_logo_2022.svg"
+      ]
+    },
+    "bundesliga": {
+      "file": "bundesliga.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bundesliga_logo.svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Bundesliga_logo.svg",
+      "aliases": [
+        "Футбол|Бундеслига",
+        "Футбол|Германия. Бундеслига",
+        "Футбол|Bundesliga"
+      ],
+      "note": "Проверить актуальность версии и право использования перед публикацией.",
+      "espn": "ger.1"
+    },
+    "super-lig": {
+      "file": "super-lig.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Trendyol_S%C3%BCper_Lig_logo_dikey.svg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Trendyol_S%C3%BCper_Lig_logo_dikey.svg",
+      "aliases": [
+        "Футбол|Турция. Суперлига"
+      ],
+      "note": "Проверить актуальность версии и право использования перед публикацией.",
+      "espn": "tur.1"
+    },
+    "cev": {
+      "file": "cev.png",
+      "source": "https://commons.wikimedia.org/wiki/File:CEV_Champions_League_2021_Logo.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/CEV_Champions_League_2021_Logo.png",
+      "aliases": [
+        "Волейбол|Лига чемпионов CEV"
+      ],
+      "note": "Проверить актуальность версии и право использования перед публикацией."
+    },
+    "vhl": {
+      "file": "vhl.png",
+      "aliases": [
+        "Хоккей|ВХЛ"
+      ],
+      "note": "Нужен проверенный оригинал, пока отображается спортивная иллюстрация.",
+      "source": "https://www.vhlru.ru/"
+    },
+    "mhl": {
+      "file": "mhl.png",
+      "aliases": [
+        "Хоккей|МХЛ"
+      ],
+      "note": "Нужен проверенный оригинал, пока отображается спортивная иллюстрация.",
+      "source": "https://mhl.khl.ru/about/smi/"
+    },
+    "khl": {
+      "file": "khl.png",
+      "aliases": [
+        "Хоккей|КХЛ"
+      ],
+      "note": "Нужен проверенный оригинал, пока отображается спортивная иллюстрация.",
+      "source": "https://www.khl.ru/news/2026/08/18/564238.html"
+    },
+    "vtb": {
+      "file": "vtb.png",
+      "aliases": [
+        "Баскетбол|Единая лига ВТБ"
+      ],
+      "note": "Нужен проверенный оригинал, пока отображается спортивная иллюстрация.",
+      "url": "https://www.vtb-league.com/docs/brand/2019/VTB%20League%20logo%20RGB%20Dark%20Background.png",
+      "source": "https://vtb-league.com/ru/pages/about-logos/"
+    },
+    "bcl": {
+      "file": "bcl.svg",
+      "aliases": [
+        "Баскетбол|Лига чемпионов (баскетбол)",
+        "Баскетбол|Лига чемпионов FIBA",
+        "Баскетбол|Лига чемпионов"
+      ],
+      "note": "Архивная версия эмблемы; проверить соответствие текущему сезону и условия использования.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Basketball_Champions_League_regular_season.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Basketball_Champions_League_regular_season.svg"
+    },
+    "elite2": {
+      "file": "elite2.png",
+      "aliases": [
+        "Баскетбол|Франция. Élite 2"
+      ],
+      "note": "Нужен проверенный оригинал, пока отображается спортивная иллюстрация."
+    },
+    "italy-volley": {
+      "file": "italy-volley.png",
+      "aliases": [
+        "Волейбол|Италия. Суперлига"
+      ],
+      "note": "Нужен проверенный оригинал, пока отображается спортивная иллюстрация."
+    },
+    "challenger": {
+      "file": "challenger.png",
+      "aliases": [
+        "Теннис|ATP Challenger. Нонтхабури 3"
+      ],
+      "note": "Нужен проверенный оригинал, пока отображается спортивная иллюстрация.",
+      "source": "https://www.atptour.com/en/news/atp-challenger-tour-on-the-rise-campaign"
+    },
+    "epl": {
+      "file": "epl.png",
+      "espn": "eng.1",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
+      "aliases": [
+        "Футбол|АПЛ",
+        "Футбол|Англия. Премьер-лига",
+        "Футбол|Премьер-лига"
+      ],
+      "note": "Проверить версию и право использования."
+    },
+    "ligue1": {
+      "file": "ligue1.png",
+      "espn": "fra.1",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard",
+      "aliases": [
+        "Футбол|Лига 1",
+        "Футбол|Франция. Лига 1"
+      ],
+      "note": "Проверить версию и право использования."
+    },
+    "rpl": {
+      "file": "rpl.png",
+      "espn": "rus.1",
+      "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/rus.1/scoreboard",
+      "aliases": [
+        "Футбол|РПЛ",
+        "Футбол|Россия. Премьер-лига"
+      ],
+      "note": "Проверить версию и право использования."
+    }
   },
-  "nba": {
-    "file": "nba.svg",
-    "source": "https://commons.wikimedia.org/wiki/File:National_Basketball_Association_logo_2017-present.svg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/National_Basketball_Association_logo_2017-present.svg",
-    "aliases": [
-      "Баскетбол|НБА",
-      "Баскетбол|NBA"
-    ],
-    "note": "Проверить актуальность версии и право использования перед публикацией."
-  },
-  "ucl": {
-    "file": "ucl.svg",
-    "source": "https://commons.wikimedia.org/wiki/File:UEFA_Champions_League_logo_no_text.svg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/UEFA_Champions_League_logo_no_text.svg",
-    "aliases": [
-      "Футбол|Лига чемпионов"
-    ],
-    "note": "Проверить актуальность версии и право использования перед публикацией."
-  },
-  "uel": {
-    "file": "uel.svg",
-    "source": "https://commons.wikimedia.org/wiki/File:UEFA_Europa_League_logo_%282024_version%29.svg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/UEFA_Europa_League_logo_%282024_version%29.svg",
-    "aliases": [
-      "Футбол|Лига Европы"
-    ],
-    "note": "Проверить актуальность версии и право использования перед публикацией."
-  },
-  "uecl": {
-    "file": "uecl.svg",
-    "source": "https://commons.wikimedia.org/wiki/File:UEFA_Conference_League_full_logo_%282024_version%29.svg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/UEFA_Conference_League_full_logo_%282024_version%29.svg",
-    "aliases": [
-      "Футбол|Лига конференций"
-    ],
-    "note": "Проверить актуальность версии и право использования перед публикацией."
-  },
-  "laliga": {
-    "file": "laliga.svg",
-    "source": "https://commons.wikimedia.org/wiki/File:LaLiga_logo_2023.svg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/LaLiga_logo_2023.svg",
-    "aliases": [
-      "Футбол|Ла Лига"
-    ],
-    "note": "Проверить актуальность версии и право использования перед публикацией."
-  },
-  "serie-a": {
-    "file": "serie-a.svg",
-    "source": "https://commons.wikimedia.org/wiki/File:Serie_A.svg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Serie_A.svg",
-    "aliases": [
-      "Футбол|Серия А"
-    ],
-    "note": "Проверить актуальность версии и право использования перед публикацией."
-  },
-  "bundesliga": {
-    "file": "bundesliga.svg",
-    "source": "https://commons.wikimedia.org/wiki/File:Bundesliga_logo.svg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Bundesliga_logo.svg",
-    "aliases": [
-      "Футбол|Бундеслига"
-    ],
-    "note": "Проверить актуальность версии и право использования перед публикацией."
-  },
-  "super-lig": {
-    "file": "super-lig.svg",
-    "source": "https://commons.wikimedia.org/wiki/File:Trendyol_S%C3%BCper_Lig_logo_dikey.svg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Trendyol_S%C3%BCper_Lig_logo_dikey.svg",
-    "aliases": [
-      "Футбол|Турция. Суперлига"
-    ],
-    "note": "Проверить актуальность версии и право использования перед публикацией."
-  },
-  "cev": {
-    "file": "cev.png",
-    "source": "https://commons.wikimedia.org/wiki/File:CEV_Champions_League_2021_Logo.png",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/CEV_Champions_League_2021_Logo.png",
-    "aliases": [
-      "Волейбол|Лига чемпионов CEV"
-    ],
-    "note": "Проверить актуальность версии и право использования перед публикацией."
-  },
-  "vhl": {
-    "file": "vhl.png",
-    "aliases": [
-      "Хоккей|ВХЛ"
-    ],
-    "note": "Нужен проверенный оригинал, пока отображается спортивная иллюстрация."
-  },
-  "mhl": {
-    "file": "mhl.png",
-    "aliases": [
-      "Хоккей|МХЛ"
-    ],
-    "note": "Нужен проверенный оригинал, пока отображается спортивная иллюстрация."
-  },
-  "khl": {
-    "file": "khl.png",
-    "aliases": [
-      "Хоккей|КХЛ"
-    ],
-    "note": "Нужен проверенный оригинал, пока отображается спортивная иллюстрация."
-  },
-  "vtb": {
-    "file": "vtb.png",
-    "aliases": [
-      "Баскетбол|Единая лига ВТБ"
-    ],
-    "note": "Нужен проверенный оригинал, пока отображается спортивная иллюстрация."
-  },
-  "bcl": {
-    "file": "bcl.png",
-    "aliases": [
-      "Баскетбол|Лига чемпионов (баскетбол)",
-      "Баскетбол|Лига чемпионов FIBA"
-    ],
-    "note": "Нужен проверенный оригинал, пока отображается спортивная иллюстрация."
-  },
-  "elite2": {
-    "file": "elite2.png",
-    "aliases": [
-      "Баскетбол|Франция. Élite 2"
-    ],
-    "note": "Нужен проверенный оригинал, пока отображается спортивная иллюстрация."
-  },
-  "italy-volley": {
-    "file": "italy-volley.png",
-    "aliases": [
-      "Волейбол|Италия. Суперлига"
-    ],
-    "note": "Нужен проверенный оригинал, пока отображается спортивная иллюстрация."
-  },
-  "challenger": {
-    "file": "challenger.png",
-    "aliases": [
-      "Теннис|ATP Challenger. Нонтхабури 3"
-    ],
-    "note": "Нужен проверенный оригинал, пока отображается спортивная иллюстрация."
+  "photos": {
+    "football": {
+      "file": "football.jpg",
+      "url": "https://images.unsplash.com/photo-1762644085617-39aa30dd9c52?fit=crop&w=1200&h=700&q=78&fm=jpg",
+      "author": "Alex Harwood",
+      "source": "https://unsplash.com/photos/soccer-field-being-watered-during-a-match-StwampMFSzk",
+      "license": "https://unsplash.com/license"
+    },
+    "hockey": {
+      "file": "hockey.jpg",
+      "url": "https://images.unsplash.com/photo-1623395135190-771352e59eb4?fit=crop&w=1200&h=700&q=78&fm=jpg",
+      "author": "Klim Musalimov",
+      "source": "https://unsplash.com/photos/a-hockey-game-is-being-played-on-an-ice-rink-TdpAaYdlyGU",
+      "license": "https://unsplash.com/license"
+    },
+    "basketball": {
+      "file": "basketball.jpg",
+      "url": "https://images.unsplash.com/photo-1768842407056-6c64fe629c2e?fit=crop&w=1200&h=700&q=78&fm=jpg",
+      "author": "Jelle Coelingh",
+      "source": "https://unsplash.com/photos/empty-basketball-court-with-hoop-and-doors-3ywRO6wbF_k",
+      "license": "https://unsplash.com/license"
+    },
+    "tennis": {
+      "file": "tennis.jpg",
+      "url": "https://images.unsplash.com/photo-1719581818342-4b5332a2c5ef?fit=crop&w=1200&h=700&q=78&fm=jpg",
+      "author": "Alex Gruber",
+      "source": "https://unsplash.com/photos/a-tennis-ball-sitting-on-a-tennis-court-L-Fz3GWKfsw",
+      "license": "https://unsplash.com/license"
+    },
+    "volleyball": {
+      "file": "volleyball.jpg",
+      "url": "https://images.unsplash.com/photo-1647686897464-556f132efe4a?fit=crop&w=1200&h=700&q=78&fm=jpg",
+      "author": "Derek Lee",
+      "source": "https://unsplash.com/photos/a-volleyball-court-with-a-net-and-a-bench-V2j5yh2tuwQ",
+      "license": "https://unsplash.com/license"
+    },
+    "esports": {
+      "file": "esports.jpg",
+      "url": "https://images.unsplash.com/photo-1558744037-2f2f6f2fbf6a?fit=crop&w=1200&h=700&q=78&fm=jpg",
+      "author": "Axville",
+      "source": "https://unsplash.com/photos/person-holding-gaming-keyboard-V0GZbofguzo",
+      "license": "https://unsplash.com/license"
+    }
   }
 }
