@@ -41,7 +41,7 @@ def espn_logo(slug):
 def fetch(task):
     group,key,e=task; folder=assets/('tournaments' if group=='logos' else 'sports');folder.mkdir(exist_ok=True)
     # Never substitute a different competition. Local file names are explicit.
-    candidates=[folder/e['file']]+[folder/(key+ext) for ext in ('.svg','.png','.jpg','.webp')]
+    candidates=[folder/e['file']]+([] if e.get('skip_legacy_local') else [folder/(key+ext) for ext in ('.svg','.png','.jpg','.webp')])
     for p in candidates:
         if p.is_file():
             try:
@@ -54,7 +54,7 @@ def fetch(task):
     def attempt(url):
         data=request(url); ext=image_type(data)
         if group=='photos' and ext=='.svg': raise ValueError('photo expected')
-        dest=folder/(key+ext);dest.write_bytes(data)
+        dest=folder/(pathlib.Path(e['file']).stem+ext);dest.write_bytes(data)
         return group,key,str(dest.relative_to(pub)).replace('\\','/'),'downloaded',url
     for url in [e.get('url')]+e.get('alternates',[]):
         if not url: continue
