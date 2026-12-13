@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://auratishe-plus.pages.dev/sitemap.xml
